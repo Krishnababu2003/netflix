@@ -1,0 +1,281 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+}
+
+.logo {
+  width: 120px;
+}
+
+.sign-in {
+  background: red;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.lang {
+  background: transparent;
+  border: 1px solid #fff;
+  color: white;
+  padding: 8px;
+  margin-right: 10px;
+  cursor:pointer;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: url("./netflix.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.6);
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  top: 40%;
+  transform: translateY(-50%);
+  padding-top:250px;
+}
+
+.hero-content h1 {
+  font-size: 50px;
+}
+
+.hero-content h3 {
+  margin: 20px 0;
+}
+
+.email-box {
+  margin-top: 20px;
+}
+
+.email-box input {
+  padding: 12px;
+  width: 300px;
+}
+
+.email-box button {
+  padding: 12px 20px;
+  background: red;
+  border: none;
+  color: white;
+}
+
+/* TRENDING */
+.trending {
+  padding: 50px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card img {
+  width: 200px;
+  border-radius: 10px;
+  margin-top:15px;
+}
+
+/* FEATURES */
+.features {
+  padding: 50px;
+}
+
+.feature-box {
+  display: flex;
+  gap: 20px;
+}
+
+.box {
+  background: #1a1a2e;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+  margin-top:15px;
+}
+
+/* FAQ */
+.faq {
+  padding: 50px;
+}
+
+.faq-item {
+  background: #303030;
+  padding: 20px;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  padding: 50px;
+  font-size: 14px;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  margin: 20px 0;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+  margin: 5px 0;
+}
+
+@media (max-width: 480px) {
+
+  nav {
+    padding: 15px 20px;
+  }
+
+  .logo {
+    width: 90px;
+  }
+
+  .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .hero-content h3 {
+    font-size: 16px;
+  }
+
+  .email-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .email-box input {
+    width: 100%;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+    margin-left:50px;
+  }
+
+  .card img {
+    width: 80%;
+  }
+
+  .feature-box {
+    flex-direction: column;
+  }
+
+  .footer-links {
+    grid-template-columns: auto;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 767px) {
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .email-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .cards {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card img {
+    width: 160px;
+  }
+
+  .feature-box {
+    flex-direction: column;
+  }
+
+  .footer-links {
+    grid-template-columns: auto auto;
+  }
+}
+
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .cards {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card img {
+    width: 180px;
+  }
+
+  .feature-box {
+    flex-wrap: wrap;
+  }
+
+  .box {
+    flex: 1 1 45%;
+  }
+
+  .footer-links {
+    grid-template-columns: auto auto auto;
+  }
+}
+
+
+@media (min-width: 992px) and (max-width: 1200px) {
+
+  .cards {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card img {
+    width: 190px;
+  }
+
+  .feature-box {
+    flex-wrap: wrap;
+  }
+
+  .box {
+    flex: 1 1 45%;
+  }
+
+  .footer-links {
+    grid-template-columns: auto auto auto auto;
+  }
+}
